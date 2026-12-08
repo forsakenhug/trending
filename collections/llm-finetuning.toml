@@ -1,0 +1,19 @@
+name = "LLM Fine-Tuning Tools"
+description = "Open source projects in the LLM Fine-Tuning Tools space. Started from the OSSInsight collection of the same name."
+repos = [
+  "unslothai/unsloth",
+  "huggingface/trl",
+  "huggingface/peft",
+  "hiyouga/LlamaFactory",
+  "axolotl-ai-cloud/axolotl",
+  "huggingface/alignment-handbook",
+  "Lightning-AI/litgpt",
+  "mlabonne/llm-course",
+  "ConardLi/easy-dataset",
+  "kubeflow/trainer",
+  "LlamaChinese/Llama-Chinese",
+  "huggingface/transformers",
+  "NVIDIA-NeMo/Speech",
+  "deepspeedai/DeepSpeed",
+  "meta-pytorch/torchtune",
+]

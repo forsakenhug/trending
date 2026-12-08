@@ -1,0 +1,13 @@
+trending
+Copyright (c) 2026 trending contributors
+
+The code in this repository is released under the MIT License (see LICENSE).
+The data this project publishes (the `data` branch and the API) is dedicated
+to the public domain under CC0 1.0.
+
+The initial files in collections/ were converted from the collection
+definitions of OSSInsight (https://github.com/pingcap/ossinsight,
+configs/collections), copyright PingCAP, licensed under the Apache License,
+Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0). They were changed
+from YAML to TOML and given descriptions. Those files remain available under
+the Apache License 2.0.

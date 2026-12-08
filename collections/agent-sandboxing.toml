@@ -1,0 +1,13 @@
+name = "Agent Sandboxing"
+description = "Open source projects in the Agent Sandboxing space. Started from the OSSInsight collection of the same name."
+repos = [
+  "e2b-dev/E2B",
+  "e2b-dev/code-interpreter",
+  "daytonaio/daytona",
+  "SWE-agent/SWE-ReX",
+  "microsoft/TaskWeaver",
+  "standardagents/arrow-js",
+  "abshkbh/arrakis",
+  "pipecat-ai/pipecat",
+  "modal-labs/modal-client",
+]

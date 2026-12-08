@@ -1,0 +1,13 @@
+name = "Go Logging Libraries"
+description = "Open source projects in the Go Logging Libraries space. Started from the OSSInsight collection of the same name."
+repos = [
+  "sirupsen/logrus",
+  "uber-go/zap",
+  "rs/zerolog",
+  "apex/log",
+  "inconshreveable/log15",
+  "phuslu/log",
+  "golang/glog",
+  "natefinch/lumberjack",
+  "lmittmann/tint",
+]

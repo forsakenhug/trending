@@ -1,0 +1,68 @@
+name: Backfill history
+
+# Fetches earlier star history for repositories that do not have it yet, a few
+# hundred an hour, then rebuilds the site. Does nothing once the queue is empty.
+on:
+  schedule:
+    - cron: "25 3-23 * * *"
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: "Most repositories to backfill"
+        default: "800"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TRENDING_SITE_URL: ${{ vars.TRENDING_SITE_URL }}
+      TRENDING_REPO_URL: ${{ vars.TRENDING_REPO_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Backfill
+        run: python -m trending backfill --budget "${{ inputs.budget || '800' }}"
+      - name: Save the data
+        id: save
+        run: |
+          cd data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -q -m "data: backfill $(date -u +%FT%H:%MZ)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build the site and API
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: python -m trending build --out dist
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        with:
+          path: dist
+      - id: deploy
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/deploy-pages@v4

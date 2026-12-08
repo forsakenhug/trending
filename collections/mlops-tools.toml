@@ -1,0 +1,23 @@
+name = "MLOps Tools"
+description = "Open source projects in the MLOps Tools space. Started from the OSSInsight collection of the same name."
+repos = [
+  "mlflow/mlflow",
+  "treeverse/dvc",
+  "pachyderm/pachyderm",
+  "optuna/optuna",
+  "kubeflow/kubeflow",
+  "bentoml/BentoML",
+  "jina-ai/serve",
+  "microsoft/nni",
+  "HumanSignal/label-studio",
+  "Netflix/metaflow",
+  "dagster-io/dagster",
+  "wandb/wandb",
+  "feast-dev/feast",
+  "clearml/clearml",
+  "polyaxon/polyaxon",
+  "SeldonIO/seldon-core",
+  "fivetran/great_expectations",
+  "kedro-org/kedro",
+  "mlrun/mlrun",
+]

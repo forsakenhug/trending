@@ -1,0 +1,21 @@
+name = "PaaS"
+description = "Open source projects in the PaaS space. Started from the OSSInsight collection of the same name."
+repos = [
+  "caprover/caprover",
+  "dokku/dokku",
+  "coollabsio/coolify",
+  "rancher/rancher",
+  "spacecloud-io/space-cloud",
+  "apex/up",
+  "tsuru/tsuru",
+  "kubevela/kubevela",
+  "encoredev/encore",
+  "remind101/empire",
+  "open-hand/choerodon",
+  "convox/rack",
+  "piku/piku",
+  "Yelp/paasta",
+  "lastbackend/lastbackend",
+  "dyrector-io/dyrectorio",
+  "berops/claudie",
+]

@@ -1,0 +1,28 @@
+name = "Testing Tools"
+description = "Open source projects in the Testing Tools space. Started from the OSSInsight collection of the same name."
+repos = [
+  "keploy/keploy",
+  "qawolf/cli",
+  "SeleniumHQ/selenium",
+  "appium/appium",
+  "apache/jmeter",
+  "teamcapybara/capybara",
+  "grafana/k6",
+  "metersphere/metersphere",
+  "testcontainers/testcontainers-java",
+  "mockito/mockito",
+  "karatelabs/karate",
+  "rest-assured/rest-assured",
+  "cypress-io/cypress",
+  "wix/Detox",
+  "DevExpress/testcafe",
+  "AirtestProject/Airtest",
+  "robotframework/robotframework",
+  "microsoft/playwright",
+  "webdriverio/webdriverio",
+  "selenide/selenide",
+  "nightwatchjs/nightwatch",
+  "getanteon/anteon",
+  "puppeteer/puppeteer",
+  "usebruno/bruno",
+]

@@ -1,0 +1,13 @@
+name = "Chaos Engineering"
+description = "Open source projects in the Chaos Engineering space. Started from the OSSInsight collection of the same name."
+repos = [
+  "chaosblade-io/chaosblade",
+  "litmuschaos/litmus",
+  "linki/chaoskube",
+  "chaos-mesh/chaos-mesh",
+  "codecentric/chaos-monkey-spring-boot",
+  "asobti/kube-monkey",
+  "chaostoolkit/chaostoolkit",
+  "Shopify/toxiproxy",
+  "vmware-archive/mangle",
+]

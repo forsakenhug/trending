@@ -1,0 +1,24 @@
+name = "Artificial Intelligence of China"
+description = "Open source projects in the Artificial Intelligence of China space. Started from the OSSInsight collection of the same name."
+repos = [
+  "ApolloAuto/apollo",
+  "open-mmlab/mmdetection",
+  "PaddlePaddle/Paddle",
+  "jina-ai/serve",
+  "Tencent/ncnn",
+  "milvus-io/milvus",
+  "tensorlayer/TensorLayer",
+  "alibaba/MNN",
+  "Angel-ML/angel",
+  "XiaoMi/mace",
+  "MegEngine/MegEngine",
+  "alibaba/x-deeplearning",
+  "baidu-research/warp-ctc",
+  "OAID/Tengine",
+  "hpcaitech/ColossalAI",
+  "Tencent/TNN",
+  "Oneflow-Inc/oneflow",
+  "mindspore-ai/mindspore",
+  "Jittor/jittor",
+  "4paradigm/OpenMLDB",
+]

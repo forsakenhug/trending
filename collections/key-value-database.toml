@@ -1,0 +1,27 @@
+name = "Key Value Database"
+description = "Open source projects in the Key Value Database space. Started from the OSSInsight collection of the same name."
+repos = [
+  "redis/redis",
+  "tikv/tikv",
+  "dragonflydb/dragonfly",
+  "apache/kvrocks",
+  "etcd-io/etcd",
+  "google/leveldb",
+  "apple/foundationdb",
+  "Tencent/MMKV",
+  "boltdb/bolt",
+  "arangodb/arangodb",
+  "dgraph-io/badger",
+  "codenotary/immudb",
+  "tidwall/buntdb",
+  "isar/hive",
+  "rosedblabs/rosedb",
+  "meta/rocksdb",
+  "memcached/memcached",
+  "patrickmn/go-cache",
+  "syndtr/goleveldb",
+  "cockroachdb/pebble",
+  "nutsdb/nutsdb",
+  "Snapchat/KeyDB",
+  "OpenAtomFoundation/pikiwidb",
+]

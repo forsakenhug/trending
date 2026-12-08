@@ -1,0 +1,17 @@
+name = "Javascript Build Tool"
+description = "Open source projects in the Javascript Build Tool space. Started from the OSSInsight collection of the same name."
+repos = [
+  "evanw/esbuild",
+  "webpack/webpack",
+  "vitejs/vite",
+  "parcel-bundler/parcel",
+  "web-infra-dev/rspack",
+  "nrwl/nx",
+  "vercel/turborepo",
+  "FredKSchott/snowpack",
+  "jaredpalmer/tsdx",
+  "rollup/rollup",
+  "developit/microbundle",
+  "preactjs/wmr",
+  "oven-sh/bun",
+]

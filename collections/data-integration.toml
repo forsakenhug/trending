@@ -1,0 +1,15 @@
+name = "Data Integration"
+description = "Open source projects in the Data Integration space. Started from the OSSInsight collection of the same name."
+repos = [
+  "apache/seatunnel",
+  "apache/sqoop",
+  "apache/logging-flume",
+  "alibaba/DataX",
+  "DTStack/chunjun",
+  "tapdata/tapdata",
+  "airbytehq/airbyte",
+  "apache/flink-cdc",
+  "apache/inlong",
+  "bytedance/bitsail",
+  "cloudquery/cloudquery",
+]

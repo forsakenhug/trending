@@ -1,0 +1,9 @@
+name = "Hyperledger Besu"
+description = "Open source projects in the Hyperledger Besu space. Started from the OSSInsight collection of the same name."
+repos = [
+  "besu-eth/besu",
+  "besu-eth/besu-docs",
+  "besu-eth/besu-errorprone-checks",
+  "besu-eth/besu-native",
+  "besu-eth/homebrew-besu",
+]

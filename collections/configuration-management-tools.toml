@@ -1,0 +1,19 @@
+name = "Configuration Management Tools"
+description = "Open source projects in the Configuration Management Tools space. Started from the OSSInsight collection of the same name."
+repos = [
+  "ansible/ansible",
+  "pulumi/pulumi",
+  "hashicorp/terraform",
+  "saltstack/salt",
+  "aws/aws-cdk",
+  "GoogleCloudPlatform/terraformer",
+  "itamae-kitchen/itamae",
+  "someengineering/fixinventory",
+  "goss-org/goss",
+  "aws/copilot-cli",
+  "puppetlabs/puppet",
+  "chef/chef",
+  "meshery/meshery",
+  "winglang/wing",
+  "opentofu/opentofu",
+]

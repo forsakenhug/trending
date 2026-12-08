@@ -1,0 +1,13 @@
+name = "BaaS"
+description = "Open source projects in the BaaS space. Started from the OSSInsight collection of the same name."
+repos = [
+  "supabase/supabase",
+  "convex/convex-backend",
+  "appwrite/appwrite",
+  "pocketbase/pocketbase",
+  "nhost/nhost",
+  "hasura/graphql-engine",
+  "parse-community/parse-server",
+  "directus/directus",
+  "kuzzleio/kuzzle",
+]

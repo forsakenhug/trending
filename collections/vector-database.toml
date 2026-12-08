@@ -1,0 +1,15 @@
+name = "Vector Database & Vector Store"
+description = "Open source projects in the Vector Database & Vector Store space. Started from the OSSInsight collection of the same name."
+repos = [
+  "qdrant/qdrant",
+  "weaviate/weaviate",
+  "milvus-io/milvus",
+  "pgvector/pgvector",
+  "chroma-core/chroma",
+  "pingcap/tidb",
+  "mongodb/mongo",
+  "elastic/elasticsearch",
+  "redis/redis",
+  "opensearch-project/OpenSearch",
+  "epsilla-cloud/vectordb",
+]

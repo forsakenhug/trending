@@ -1,0 +1,14 @@
+name = "AI Agent Marketplace"
+description = "Open source projects in the AI Agent Marketplace space. Started from the OSSInsight collection of the same name."
+repos = [
+  "Significant-Gravitas/AutoGPT",
+  "crewAIInc/crewAI",
+  "microsoft/autogen",
+  "agno-agi/agno",
+  "OpenBMB/AgentVerse",
+  "THUDM/AgentBench",
+  "smol-ai/developer",
+  "OpenBMB/ChatDev",
+  "letta-ai/letta",
+  "SWE-agent/SWE-agent",
+]

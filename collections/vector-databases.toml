@@ -1,0 +1,16 @@
+name = "Vector Databases"
+description = "Open source projects in the Vector Databases space. Started from the OSSInsight collection of the same name."
+repos = [
+  "milvus-io/milvus",
+  "qdrant/qdrant",
+  "chroma-core/chroma",
+  "weaviate/weaviate",
+  "pgvector/pgvector",
+  "opensearch-project/OpenSearch",
+  "redis/redis",
+  "elastic/elasticsearch",
+  "vespa-engine/vespa",
+  "marqo-ai/marqo",
+  "activeloopai/deeplake",
+  "lancedb/lancedb",
+]

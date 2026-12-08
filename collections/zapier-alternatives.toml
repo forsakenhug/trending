@@ -1,0 +1,8 @@
+name = "Zapier Alternatives"
+description = "Open source projects in the Zapier Alternatives space. Started from the OSSInsight collection of the same name."
+repos = [
+  "automatisch/automatisch",
+  "activepieces/activepieces",
+  "n8n-io/n8n",
+  "PipedreamHQ/pipedream",
+]

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Track a repository
+    url: https://github.com/mitchellfarley/trending/edit/main/tracked.txt
+    about: Add one line to tracked.txt and open a pull request. No issue needed.

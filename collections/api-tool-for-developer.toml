@@ -1,0 +1,21 @@
+name = "API tool for developer"
+description = "Open source projects in the API tool for developer space. Started from the OSSInsight collection of the same name."
+repos = [
+  "hoppscotch/hoppscotch",
+  "boyney123/mockit",
+  "mockoon/mockoon",
+  "stoplightio/prism",
+  "swagger-api/swagger-ui",
+  "Kong/insomnia",
+  "Orange-OpenSource/hurl",
+  "graphql/graphql-playground",
+  "graphql-hive/graphql-inspector",
+  "altair-graphql/altair",
+  "graphql/graphiql",
+  "APIs-guru/graphql-voyager",
+  "graphql-editor/graphql-editor",
+  "apioo/fusio",
+  "requestly/requestly",
+  "keploy/keploy",
+  "usebruno/bruno",
+]

@@ -1,0 +1,22 @@
+name: Suggest a collection
+description: Propose a new curated list, or a change to one.
+labels: ["collection"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Collection name
+      placeholder: Open source vector databases
+    validations:
+      required: true
+  - type: textarea
+    id: repos
+    attributes:
+      label: Repositories
+      description: One owner/name per line. At least three.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why these belong together

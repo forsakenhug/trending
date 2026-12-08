@@ -1,0 +1,47 @@
+# The data
+
+Everything this project knows is in plain CSV files on the [`data` branch](../../../tree/data). It is
+dedicated to the public domain (CC0 1.0). Download it, mirror it, build on it.
+
+## Files
+
+| File | What it holds |
+|---|---|
+| `repos.csv` | One row per tracked repository: GitHub id, name, language, creation date, archived flag, latest star count, description. |
+| `snapshots/YYYY/YYYY-MM-DD.csv` | `id,stars,forks` for every tracked repository at the end of that UTC day. One new file a day. |
+| `backfill/NN.csv` | Daily star gains from before tracking began: `id,last_day,total,gains`. `gains` is a space-separated list, oldest first, ending on `last_day`; `total` is the star count at the end of `last_day`. |
+
+Repositories are keyed by GitHub's numeric id, so renames and transfers do not break a history.
+
+## Which repositories are tracked
+
+1. Every public repository with **1,000 or more stars**.
+2. Every public repository **under 90 days old with 100 or more stars**, so new projects are caught while
+   they are taking off.
+3. Every repository named in [`collections/`](../collections) or [`tracked.txt`](../tracked.txt).
+
+A repository that drops below a threshold stays tracked. A repository that is deleted or made private keeps its
+history but stops updating.
+
+## How it is collected
+
+- **Snapshot (daily, just after 00:00 UTC).** One GraphQL request reads the star and fork totals of 100
+  repositories, so the whole set costs under a thousand requests. The snapshot is labelled with the day that
+  just ended. GitHub Actions can start late, and a large set can take a second run to finish, so a total may be
+  read up to about two hours after midnight.
+- **Discovery (daily and weekly).** GitHub search finds repositories that newly meet the rules.
+- **Backfill (hourly until done).** `GET /repos/{owner}/{repo}/stargazers/history` returns daily star counts.
+  One request covers about 30 weeks for one repository, so new repositories get roughly seven months of history
+  when they are first tracked.
+
+## Why snapshots
+
+Until 2025 the public GitHub event feed carried every star, and tools could count them. It no longer does, and
+since mid-2026 the list of who starred a repository is private. A daily snapshot of totals is the cheap,
+durable way to keep a record that covers many repositories at once.
+
+## Known limits
+
+- Rankings only cover repositories whose history reaches the latest day.
+- A repository that gains and loses the same number of stars in one day shows no change.
+- Before the first snapshot of a repository, history is limited to what the backfill returned.

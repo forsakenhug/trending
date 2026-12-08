@@ -1,0 +1,13 @@
+name = "AI Code Review"
+description = "Open source projects in the AI Code Review space. Started from the OSSInsight collection of the same name."
+repos = [
+  "The-PR-Agent/pr-agent",
+  "qodo-ai/qodo-cover",
+  "continuedev/continue",
+  "microsoft/promptflow",
+  "aorwall/moatless-tools",
+  "TechNickAI/AICodeBot",
+  "SWE-bench/SWE-bench",
+  "SWE-agent/SWE-agent",
+  "openai/evals",
+]

@@ -1,0 +1,24 @@
+name = "Coding Agents"
+description = "Open source projects in the Coding Agents space. Started from the OSSInsight collection of the same name."
+repos = [
+  "anomalyco/opencode",
+  "anthropics/claude-code",
+  "openai/codex",
+  "cline/cline",
+  "OpenHands/OpenHands",
+  "plandex-ai/plandex",
+  "aaif-goose/goose",
+  "opencode-ai/opencode",
+  "earendil-works/pi",
+  "charmbracelet/crush",
+  "oraios/serena",
+  "The-PR-Agent/pr-agent",
+  "Aider-AI/aider",
+  "RooCodeInc/Roo-Code",
+  "continuedev/continue",
+  "google-gemini/gemini-cli",
+  "stackblitz/bolt.new",
+  "cursor/cursor",
+  "evilsocket/nerve",
+  "zed-industries/zed",
+]

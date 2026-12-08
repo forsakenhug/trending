@@ -1,0 +1,141 @@
+"""Reading and writing the dataset (the files on the `data` branch).
+
+Layout, relative to the data directory:
+
+  repos.csv                       one row per tracked repository
+  snapshots/YYYY/YYYY-MM-DD.csv   star and fork totals at the end of that UTC day
+  backfill/NN.csv                 daily star gains before tracking began, from
+                                  GitHub's star history endpoint
+"""
+import csv
+import dataclasses
+import datetime
+import os
+import zlib
+
+BACKFILL_SHARDS = 64
+SERIES_SHARDS = 1024
+REPO_FIELDS = ["id", "node_id", "name", "language", "created", "archived", "stars", "description"]
+
+
+@dataclasses.dataclass
+class Repo:
+    id: int
+    node_id: str
+    name: str
+    language: str = ""
+    created: str = ""
+    archived: bool = False
+    description: str = ""
+    stars: int = 0
+
+
+def clean(text, limit=200):
+    """One-line, length-capped text that is safe to keep in a CSV cell."""
+    text = " ".join((text or "").split())
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
+
+
+def series_shard(name):
+    """Which series file holds a repository. Must match site/netlify/functions/chart.mjs."""
+    return zlib.crc32(name.lower().encode()) % SERIES_SHARDS
+
+
+def _write(path, header, rows):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", newline="", encoding="utf-8") as fh:
+        out = csv.writer(fh, lineterminator="\n")
+        out.writerow(header)
+        out.writerows(rows)
+    os.replace(tmp, path)
+
+
+def load_repos(data):
+    repos = {}
+    path = os.path.join(data, "repos.csv")
+    if not os.path.exists(path):
+        return repos
+    with open(path, newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            repos[int(row["id"])] = Repo(
+                id=int(row["id"]), node_id=row["node_id"], name=row["name"], language=row["language"],
+                created=row["created"], archived=row["archived"] == "1",
+                description=row["description"], stars=int(row["stars"] or 0),
+            )
+    return repos
+
+
+def save_repos(data, repos):
+    rows = [
+        [r.id, r.node_id, r.name, r.language, r.created, "1" if r.archived else "0", r.stars, r.description]
+        for r in sorted(repos.values(), key=lambda r: r.id)
+    ]
+    _write(os.path.join(data, "repos.csv"), REPO_FIELDS, rows)
+
+
+def snapshot_path(data, day):
+    return os.path.join(data, "snapshots", day[:4], day + ".csv")
+
+
+def load_snapshot(data, day):
+    """{repo_id: (stars, forks)} for one day, or {} when there is no snapshot."""
+    path = snapshot_path(data, day)
+    snap = {}
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as fh:
+            reader = csv.reader(fh)
+            next(reader, None)
+            for rid, stars, forks in reader:
+                snap[int(rid)] = (int(stars), int(forks))
+    return snap
+
+
+def save_snapshot(data, day, snap):
+    rows = [[rid, s, f] for rid, (s, f) in sorted(snap.items())]
+    _write(snapshot_path(data, day), ["id", "stars", "forks"], rows)
+
+
+def snapshot_days(data):
+    days = []
+    root = os.path.join(data, "snapshots")
+    for dirpath, _, files in os.walk(root):
+        days += [f[:-4] for f in files if f.endswith(".csv")]
+    return sorted(days)
+
+
+def load_backfill(data):
+    """{repo_id: (last_day, total_at_end_of_last_day, [daily gains, oldest first])}"""
+    out = {}
+    root = os.path.join(data, "backfill")
+    if not os.path.isdir(root):
+        return out
+    for name in sorted(os.listdir(root)):
+        if not name.endswith(".csv"):
+            continue
+        with open(os.path.join(root, name), newline="", encoding="utf-8") as fh:
+            reader = csv.reader(fh)
+            next(reader, None)
+            for rid, last_day, total, gains in reader:
+                out[int(rid)] = (last_day, int(total), [int(g) for g in gains.split()])
+    return out
+
+
+def save_backfill(data, backfill, only_ids=None):
+    """Write backfill shards. With `only_ids`, rewrite just the shards those ids live in."""
+    shards = {}
+    wanted = None if only_ids is None else {rid % BACKFILL_SHARDS for rid in only_ids}
+    for rid, (last_day, total, gains) in backfill.items():
+        shard = rid % BACKFILL_SHARDS
+        if wanted is None or shard in wanted:
+            shards.setdefault(shard, []).append([rid, last_day, total, " ".join(map(str, gains))])
+    for shard, rows in shards.items():
+        _write(os.path.join(data, "backfill", f"{shard:02d}.csv"), ["id", "last_day", "total", "gains"], sorted(rows))
+
+
+def day_add(day, n):
+    return (datetime.date.fromisoformat(day) + datetime.timedelta(days=n)).isoformat()
+
+
+def utc_today():
+    return datetime.datetime.now(datetime.timezone.utc).date().isoformat()

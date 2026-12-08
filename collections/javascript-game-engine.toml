@@ -1,0 +1,27 @@
+name = "Javascript Game Engine"
+description = "Open source projects in the Javascript Game Engine space. Started from the OSSInsight collection of the same name."
+repos = [
+  "pixijs/pixijs",
+  "phaserjs/phaser",
+  "melonjs/melonJS",
+  "gamelab/kiwi.js",
+  "craftyjs/Crafty",
+  "liabru/matter-js",
+  "piqnt/stage.js",
+  "cocos2d/cocos2d-html5",
+  "playcanvas/engine",
+  "cookiengineer/lycheejs",
+  "BabylonJS/Babylon.js",
+  "ekelokorpi/panda-engine",
+  "qiciengine/qiciengine",
+  "WhitestormJS/whs.js",
+  "GooTechnologies/goojs",
+  "piqnt/planck.js",
+  "Irrelon/ige",
+  "4ian/GDevelop",
+  "mrdoob/three.js",
+  "phoboslab/Impact",
+  "cloud9c/taro",
+  "replit/kaboom",
+  "straker/kontra",
+]

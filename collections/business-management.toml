@@ -1,0 +1,17 @@
+name = "Business Management"
+description = "Open source projects in the Business Management space. Started from the OSSInsight collection of the same name."
+repos = [
+  "akaunting/akaunting",
+  "Gnucash/gnucash",
+  "frappe/frappe",
+  "frappe/erpnext",
+  "frappe/books",
+  "crater-invoice-inc/crater",
+  "invoiceninja/invoiceninja",
+  "InvoicePlane/InvoicePlane",
+  "Dolibarr/dolibarr",
+  "ledger/ledger",
+  "odoo/odoo",
+  "FrontAccountingERP/FA",
+  "calcom/cal.diy",
+]

@@ -1,0 +1,26 @@
+name = "Documentation Generator"
+description = "Open source projects in the Documentation Generator space. Started from the OSSInsight collection of the same name."
+repos = [
+  "fuma-nama/fumadocs",
+  "meta/docusaurus",
+  "mkdocs/mkdocs",
+  "squidfunk/mkdocs-material",
+  "sphinx-doc/sphinx",
+  "vuejs/vuepress",
+  "vuejs/vitepress",
+  "11ty/buildawesome",
+  "hexojs/hexo",
+  "getzola/zola",
+  "HugoBlox/kit",
+  "docsifyjs/docsify",
+  "GitbookIO/gitbook",
+  "readthedocs/readthedocs.org",
+  "just-the-docs/just-the-docs",
+  "docsy/docsy",
+  "alex-shpak/hugo-book",
+  "matcornic/hugo-theme-learn",
+  "jpedroschmitz/rocketdocs",
+  "shuding/nextra",
+  "rust-lang/mdBook",
+  "doxygen/doxygen",
+]

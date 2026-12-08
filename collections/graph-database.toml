@@ -1,0 +1,21 @@
+name = "Graph Database"
+description = "Open source projects in the Graph Database space. Started from the OSSInsight collection of the same name."
+repos = [
+  "neo4j/neo4j",
+  "arangodb/arangodb",
+  "geldata/gel",
+  "vesoft-inc/nebula",
+  "orientechnologies/orientdb",
+  "JanusGraph/janusgraph",
+  "RedisGraph/RedisGraph",
+  "cayleygraph/cayley",
+  "dgraph-io/dgraph",
+  "terminusdb/terminusdb",
+  "memgraph/memgraph",
+  "skaiworldwide-oss/agensgraph",
+  "indradb/indradb",
+  "surrealdb/surrealdb",
+  "apache/age",
+  "FalkorDB/FalkorDB",
+  "kuzudb/kuzu",
+]

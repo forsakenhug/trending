@@ -1,0 +1,22 @@
+name = "Search Engine"
+description = "Open source projects in the Search Engine space. Started from the OSSInsight collection of the same name."
+repos = [
+  "elastic/elasticsearch",
+  "meilisearch/meilisearch",
+  "valeriansaliou/sonic",
+  "typesense/typesense",
+  "nextapps-de/flexsearch",
+  "RediSearch/RediSearch",
+  "searx/searx",
+  "quickwit-oss/tantivy",
+  "quickwit-oss/quickwit",
+  "crate/crate",
+  "zincsearch/zincsearch",
+  "manticoresoftware/manticoresearch",
+  "weaviate/weaviate",
+  "mosuka/bayard",
+  "qdrant/qdrant",
+  "paradedb/paradedb",
+  "apache/solr",
+  "apache/lucene",
+]

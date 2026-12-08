@@ -1,0 +1,11 @@
+name: Idea
+description: A feature, a new kind of data, or a change to the ranking.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would it let people do that they cannot do now?
+    validations:
+      required: true

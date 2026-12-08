@@ -1,0 +1,17 @@
+name = "Finance"
+description = "Open source projects in the Finance space. Started from the OSSInsight collection of the same name."
+repos = [
+  "openbq-org/OpenBB",
+  "vnpy/vnpy",
+  "waditu/tushare",
+  "microsoft/qlib",
+  "ranaroussi/yfinance",
+  "TA-Lib/ta-lib-python",
+  "QuantConnect/Lean",
+  "akfamily/akshare",
+  "StockSharp/StockSharp",
+  "ricequant/rqalpha",
+  "PyPortfolio/PyPortfolioOpt",
+  "quantopian/alphalens",
+  "ranaroussi/quantstats",
+]

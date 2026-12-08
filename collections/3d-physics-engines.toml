@@ -1,0 +1,14 @@
+name = "3D Physics Engines"
+description = "Open source projects in the 3D Physics Engines space. Started from the OSSInsight collection of the same name."
+repos = [
+  "bepu/bepuphysics2",
+  "bulletphysics/bullet3",
+  "DanielChappuis/reactphysics3d",
+  "dimforge/rapier",
+  "google-deepmind/mujoco",
+  "avianphysics/avian",
+  "jrouwe/JoltPhysics",
+  "MADEAPPS/newton-dynamics",
+  "NVIDIA-Omniverse/PhysX",
+  "projectchrono/chrono",
+]

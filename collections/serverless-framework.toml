@@ -1,0 +1,21 @@
+name = "Serverless Framework"
+description = "Open source projects in the Serverless Framework space. Started from the OSSInsight collection of the same name."
+repos = [
+  "serverless/serverless",
+  "openfaas/faas",
+  "firecracker-microvm/firecracker",
+  "aws/serverless-application-model",
+  "vmware-archive/kubeless",
+  "openfaas/faas-netes",
+  "serverless/serverless-graphql",
+  "apache/openwhisk",
+  "fission/fission",
+  "TIBCOSoftware/flogo",
+  "iron-io/functions",
+  "open-lambda/open-lambda",
+  "fnproject/fn",
+  "knative/serving",
+  "dapr/dapr",
+  "nuclio/nuclio",
+  "metrue/fx",
+]

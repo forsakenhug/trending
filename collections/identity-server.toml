@@ -1,0 +1,16 @@
+name = "Identity Server"
+description = "Open source projects in the Identity Server space. Started from the OSSInsight collection of the same name."
+repos = [
+  "supertokens/supertokens-core",
+  "ory/kratos",
+  "keycloak/keycloak",
+  "privacyidea/privacyidea",
+  "apereo/cas",
+  "casdoor/casdoor",
+  "DuendeArchive/IdentityServer4",
+  "nextauthjs/next-auth",
+  "logto-io/logto",
+  "zitadel/zitadel",
+  "lucia-auth/lucia",
+  "Permify/permify",
+]

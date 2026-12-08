@@ -1,0 +1,16 @@
+name = "AI Evaluation & Testing"
+description = "Open source projects in the AI Evaluation & Testing space. Started from the OSSInsight collection of the same name."
+repos = [
+  "openai/evals",
+  "EleutherAI/lm-evaluation-harness",
+  "confident-ai/deepeval",
+  "promptfoo/promptfoo",
+  "langfuse/langfuse",
+  "wandb/wandb",
+  "Arize-ai/phoenix",
+  "comet-ml/opik",
+  "traceloop/openllmetry",
+  "Agenta-AI/agenta",
+  "NVIDIA/garak",
+  "anthropics/evals",
+]

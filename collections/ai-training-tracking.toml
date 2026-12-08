@@ -1,0 +1,8 @@
+name = "AI Training Observability"
+description = "Open source projects in the AI Training Observability space. Started from the OSSInsight collection of the same name."
+repos = [
+  "wandb/wandb",
+  "SwanHubX/SwanLab",
+  "tensorflow/tensorboard",
+  "PaddlePaddle/VisualDL",
+]

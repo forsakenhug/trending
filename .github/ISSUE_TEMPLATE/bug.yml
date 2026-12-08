@@ -1,0 +1,11 @@
+name: Something is wrong
+description: A wrong number, a broken chart or page, or a bug in the code.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: Include the address or repository, what you saw and what you expected.
+    validations:
+      required: true

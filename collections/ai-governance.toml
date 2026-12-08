@@ -1,0 +1,14 @@
+name = "AI Governance"
+description = "Open source projects in the AI Governance space. Started from the OSSInsight collection of the same name."
+repos = [
+  "fairlearn/fairlearn",
+  "Trusted-AI/AIF360",
+  "Trusted-AI/AIX360",
+  "microsoft/responsible-ai-toolbox",
+  "shap/shap",
+  "meta-pytorch/captum",
+  "PAIR-code/what-if-tool",
+  "data-privacy-stack/presidio",
+  "guardrails-ai/guardrails",
+  "EthicalML/xai",
+]

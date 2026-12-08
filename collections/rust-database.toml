@@ -1,0 +1,23 @@
+name = "Rust Database"
+description = "Open source projects in the Rust Database space. Started from the OSSInsight collection of the same name."
+repos = [
+  "tikv/tikv",
+  "meilisearch/meilisearch",
+  "spacejam/sled",
+  "MaterializeInc/materialize",
+  "databendlabs/databend",
+  "erikgrinaker/toydb",
+  "risingwavelabs/risingwave",
+  "indradb/indradb",
+  "apache/horaedb",
+  "skytable/skytable",
+  "PumpkinDB/PumpkinDB",
+  "valeriansaliou/sonic",
+  "neondatabase/neon",
+  "cswinter/LocustDB",
+  "tensorbase/tensorbase",
+  "GreptimeTeam/greptimedb",
+  "surrealdb/surrealdb",
+  "cozodb/cozo",
+  "qdrant/qdrant",
+]

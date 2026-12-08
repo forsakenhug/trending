@@ -1,0 +1,21 @@
+name = "Cpp CLI Parsing"
+description = "Open source projects in the Cpp CLI Parsing space. Started from the OSSInsight collection of the same name."
+repos = [
+  "adishavit/argh",
+  "bfgroup/Lyra",
+  "boostorg/program_options",
+  "catchorg/Clara",
+  "CLIUtils/CLI11",
+  "docopt/docopt.cpp",
+  "gflags/gflags",
+  "gknowles/dimcli",
+  "jamolnng/argparse",
+  "jarro2783/cxxopts",
+  "kamchatka-volcano/cmdlime",
+  "kongaskristjan/fire-hpp",
+  "lukedeo/option-parser",
+  "mmahnic/argumentum",
+  "muellan/clipp",
+  "p-ranav/argparse",
+  "Taywee/args",
+]

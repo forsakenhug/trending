@@ -1,0 +1,16 @@
+name = "Google ADK Python"
+description = "Open source projects in the Google ADK Python space. Started from the OSSInsight collection of the same name."
+repos = [
+  "google/adk-python",
+  "google/adk-web",
+  "google/adk-java",
+  "a2aproject/A2A",
+  "Sri-Krishna-V/awesome-adk-agents",
+  "raphaelmansuy/adk_training",
+  "arjunprabhulal/adk-vertex-ai-rag-engine",
+  "sokart/adk-walkthrough",
+  "RashRAJ/awesome-adk",
+  "tsubasakong/awesome-google-adk",
+  "ksmin23/my-adk-python-samples",
+  "mongodb-developer/MongoDB-ADK-Agents",
+]

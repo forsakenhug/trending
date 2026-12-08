@@ -1,0 +1,13 @@
+name = "Mocking and Stubbing tools"
+description = "Open source projects in the Mocking and Stubbing tools space. Started from the OSSInsight collection of the same name."
+repos = [
+  "mock-server/mockserver-monorepo",
+  "keploy/keploy",
+  "wiremock/wiremock",
+  "mockoon/mockoon",
+  "SpectoLabs/hoverfly",
+  "mountebank-testing/mountebank",
+  "requestly/requestly",
+  "uber-go/mock",
+  "microcks/microcks",
+]

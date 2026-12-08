@@ -1,0 +1,19 @@
+name = "Ansible DevTools"
+description = "Open source projects in the Ansible DevTools space. Started from the OSSInsight collection of the same name."
+repos = [
+  "ansible/molecule",
+  "ansible-community/molecule-plugins",
+  "ansible-community/protogen",
+  "ansible-community/role2collection",
+  "ansible-community/sphinx_ansible_theme",
+  "ansible/ansible-compat",
+  "ansible/ansible-language-server",
+  "ansible/ansible-lint",
+  "ansible/ansible-navigator",
+  "ansible/creator-ee",
+  "ansible/team-devtools",
+  "ansible/vscode-ansible",
+  "pycontribs/enrich",
+  "pycontribs/selinux",
+  "pycontribs/subprocess-tee",
+]

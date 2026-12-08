@@ -1,0 +1,14 @@
+name = "Open Source Data Catalogs"
+description = "Open source projects in the Open Source Data Catalogs space. Started from the OSSInsight collection of the same name."
+repos = [
+  "amundsen-io/amundsen",
+  "datahub-project/datahub",
+  "MarquezProject/marquez",
+  "apache/atlas",
+  "ckan/ckan",
+  "magda-io/magda",
+  "opendatadiscovery/odd-platform",
+  "open-metadata/OpenMetadata",
+  "patschwork/meta_grid",
+  "grai-io/grai-core",
+]

@@ -1,0 +1,18 @@
+name = "javascript ORM"
+description = "Open source projects in the javascript ORM space. Started from the OSSInsight collection of the same name."
+repos = [
+  "prisma/orm",
+  "sequelize/sequelize",
+  "typeorm/typeorm",
+  "Automattic/mongoose",
+  "bookshelf/bookshelf",
+  "Vincit/objection.js",
+  "balderdashy/waterline",
+  "knex/knex",
+  "dmfay/massive-js",
+  "mikro-orm/mikro-orm",
+  "gajus/slonik",
+  "drizzle-team/drizzle-orm",
+  "kysely-org/kysely",
+  "jawj/zapatos",
+]

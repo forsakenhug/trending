@@ -1,0 +1,15 @@
+name = "React Framework"
+description = "Open source projects in the React Framework space. Started from the OSSInsight collection of the same name."
+repos = [
+  "vercel/next.js",
+  "alephjs/aleph.js",
+  "gatsbyjs/gatsby",
+  "marmelab/react-admin",
+  "remix-run/remix",
+  "remix-run/react-router",
+  "blitz-js/blitz",
+  "refinedev/refine",
+  "Shopify/hydrogen",
+  "redwoodjs/graphql",
+  "meta/docusaurus",
+]

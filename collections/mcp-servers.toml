@@ -1,0 +1,24 @@
+name = "MCP Servers"
+description = "Open source projects in the MCP Servers space. Started from the OSSInsight collection of the same name."
+repos = [
+  "microsoft/playwright-mcp",
+  "github/github-mcp-server",
+  "PrefectHQ/fastmcp",
+  "awslabs/mcp",
+  "GLips/Figma-Context-MCP",
+  "googleapis/mcp-toolbox",
+  "hangwin/mcp-chrome",
+  "BeehiveInnovations/pal-mcp-server",
+  "mcp-use/mcp-use",
+  "modelcontextprotocol/inspector",
+  "LaurieWired/GhidraMCP",
+  "idosal/git-mcp",
+  "upstash/context7",
+  "tavily-ai/tavily-mcp",
+  "modelcontextprotocol/servers",
+  "supabase/mcp",
+  "executeautomation/mcp-playwright",
+  "activepieces/activepieces",
+  "anthropics/claude-quickstarts",
+  "stripe/ai",
+]

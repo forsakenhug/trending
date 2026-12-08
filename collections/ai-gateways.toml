@@ -1,0 +1,21 @@
+name = "AI Gateways"
+description = "Open source projects in the AI Gateways space. Started from the OSSInsight collection of the same name."
+repos = [
+  "BerriAI/litellm",
+  "Portkey-AI/gateway",
+  "Helicone/ai-gateway",
+  "IBM/mcp-context-forge",
+  "maximhq/bifrost",
+  "looplj/axonhub",
+  "cheaper-inference/OmniRoute",
+  "songquanpeng/one-api",
+  "tensorzero/tensorzero",
+  "coaidev/coai",
+  "labring/aiproxy",
+  "smg-project/smg",
+  "mylxsw/llm-gateway",
+  "traceloop/hub",
+  "higress-group/higress",
+  "apache/apisix",
+  "Kong/kong",
+]

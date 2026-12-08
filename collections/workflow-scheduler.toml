@@ -1,0 +1,13 @@
+name = "Workflow Scheduler"
+description = "Open source projects in the Workflow Scheduler space. Started from the OSSInsight collection of the same name."
+repos = [
+  "apache/dolphinscheduler",
+  "apache/airflow",
+  "azkaban/azkaban",
+  "apache/oozie",
+  "xuxueli/xxl-job",
+  "kestra-io/kestra",
+  "temporalio/temporal",
+  "PowerJob/PowerJob",
+  "PrefectHQ/prefect",
+]

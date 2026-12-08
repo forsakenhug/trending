@@ -1,0 +1,16 @@
+name = "Slack Alternative"
+description = "Open source projects in the Slack Alternative space. Started from the OSSInsight collection of the same name."
+repos = [
+  "zulip/zulip",
+  "stoatchat/stoatchat",
+  "RocketChat/Rocket.Chat",
+  "mattermost/mattermost",
+  "wireapp/wire-server",
+  "linagora/twake-workplace",
+  "element-hq/element-web",
+  "sdelements/lets-chat",
+  "matrix-org/synapse",
+  "spacebarchat/spacebarchat",
+  "Linen-dev/linen.dev",
+  "hcengineering/platform",
+]

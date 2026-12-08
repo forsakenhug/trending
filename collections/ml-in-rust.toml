@@ -1,0 +1,14 @@
+name = "ML in Rust"
+description = "Open source projects in the ML in Rust space. Started from the OSSInsight collection of the same name."
+repos = [
+  "tracel-ai/burn",
+  "chelsea0x3b/cudarc",
+  "chelsea0x3b/dfdx",
+  "guillaume-be/rust-bert",
+  "huggingface/candle",
+  "LaurentMazare/tch-rs",
+  "pykeio/ort",
+  "rust-ml/linfa",
+  "sonos/tract",
+  "tensorflow/rust",
+]

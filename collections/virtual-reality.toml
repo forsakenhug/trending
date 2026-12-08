@@ -1,0 +1,14 @@
+name = "Virtual Reality"
+description = "Open source projects in the Virtual Reality space. Started from the OSSInsight collection of the same name."
+repos = [
+  "OpenHMD/OpenHMD",
+  "alvr-org/ALVR",
+  "icosa-foundation/open-brush",
+  "matrix-org/thirdroom",
+  "vircadia/vircadia-native-core",
+  "GodotVR/godot_openvr",
+  "Igalia/wolvic",
+  "aframevr/aframe",
+  "overte-org/overte",
+  "StereoKit/StereoKit",
+]

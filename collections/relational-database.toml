@@ -1,0 +1,26 @@
+name = "Relational Database"
+description = "Open source projects in the Relational Database space. Started from the OSSInsight collection of the same name."
+repos = [
+  "pingcap/tidb",
+  "cockroachdb/cockroach",
+  "ClickHouse/ClickHouse",
+  "vitessio/vitess",
+  "yugabyte/yugabyte-db",
+  "citusdata/citus",
+  "MariaDB/server",
+  "apache/doris",
+  "apache/kylin",
+  "StarRocks/starrocks",
+  "percona/percona-server",
+  "oceanbase/oceanbase",
+  "risinglightdb/risinglight",
+  "polardb/polardbx-sql",
+  "polardb/polardbx-engine",
+  "risingwavelabs/risingwave",
+  "prestodb/presto",
+  "postgres/postgres",
+  "duckdb/duckdb",
+  "apache/shardingsphere",
+  "CUBRID/cubrid",
+  "apache/cloudberry",
+]

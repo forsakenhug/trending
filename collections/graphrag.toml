@@ -1,0 +1,15 @@
+name = "GraphRAG - Knowledge Graph based RAG"
+description = "Open source projects in the GraphRAG - Knowledge Graph based RAG space. Started from the OSSInsight collection of the same name."
+repos = [
+  "pingcap/autoflow",
+  "pingcap/tidb",
+  "FalkorDB/FalkorDB",
+  "neo4j/neo4j-graphrag-python",
+  "topoteretes/cognee",
+  "eosphoros-ai/DB-GPT",
+  "langchain-ai/langchain",
+  "run-llama/llama_index",
+  "neo4j/neo4j",
+  "aerospike/aerospike-server",
+  "OpenSPG/KAG",
+]

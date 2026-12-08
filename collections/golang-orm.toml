@@ -1,0 +1,23 @@
+name = "Golang ORM"
+description = "Open source projects in the Golang ORM space. Started from the OSSInsight collection of the same name."
+repos = [
+  "go-gorm/gorm",
+  "ent/ent",
+  "go-xorm/xorm",
+  "sqlc-dev/sqlc",
+  "go-pg/pg",
+  "aarondl/sqlboiler",
+  "go-gorp/gorp",
+  "xo/dbtpl",
+  "xo/ox",
+  "upper/db",
+  "go-reform/reform",
+  "steebchen/prisma-client-go",
+  "uptrace/bun",
+  "gohouse/gorose",
+  "gobuffalo/pop",
+  "src-d/go-kallax",
+  "huandu/go-sqlbuilder",
+  "stephenafamo/bob",
+  "yaitoo/sqle",
+]

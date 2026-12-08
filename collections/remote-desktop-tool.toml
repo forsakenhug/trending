@@ -1,0 +1,16 @@
+name = "Remote Desktop Tool"
+description = "Open source projects in the Remote Desktop Tool space. Started from the OSSInsight collection of the same name."
+repos = [
+  "rustdesk/rustdesk",
+  "miroslavpejic85/p2p",
+  "quasar/Quasar",
+  "zhaojh329/rtty",
+  "FreeRDP/FreeRDP",
+  "mRemoteNG/mRemoteNG",
+  "TigerVNC/tigervnc",
+  "rdesktop/rdesktop",
+  "FreeRDP/Remmina",
+  "apache/guacamole-server",
+  "neutrinolabs/xrdp",
+  "gravitational/teleport",
+]

@@ -1,0 +1,16 @@
+name = "Robotics"
+description = "Open source projects in the Robotics space. Started from the OSSInsight collection of the same name."
+repos = [
+  "robotology/yarp",
+  "MyRobotLab/myrobotlab",
+  "ros2/ros2",
+  "orocos/orocos_kinematics_dynamics",
+  "petercorke/robotics-toolbox-python",
+  "bulletphysics/bullet3",
+  "ompl/ompl",
+  "facebookresearch/pyrobot",
+  "gazebosim/gz-sim",
+  "rdiankov/openrave",
+  "arduino/Arduino",
+  "AtsushiSakai/PythonRobotics",
+]

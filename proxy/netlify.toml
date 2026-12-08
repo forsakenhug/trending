@@ -1,0 +1,23 @@
+# The trending.co front door.
+#
+# The website and the API are static files built by GitHub Actions and served
+# by GitHub Pages. This small Netlify site puts them on trending.co and adds
+# the one thing static hosting cannot do: drawing a chart for any repository
+# on request. See docs/hosting.md.
+
+[build]
+  publish = "public"
+
+[functions]
+  directory = "functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/*"
+  to = "https://mitchellfarley.github.io/trending/:splat"
+  status = 200
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"

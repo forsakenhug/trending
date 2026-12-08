@@ -1,0 +1,21 @@
+name = "Anomaly Detection Software"
+description = "Open source projects in the Anomaly Detection Software space. Started from the OSSInsight collection of the same name."
+repos = [
+  "open-edge-platform/anomalib",
+  "salesforce/Merlion",
+  "stumpy-dev/stumpy",
+  "unit8co/darts",
+  "yzhao062/pyod",
+  "pygod-team/pygod",
+  "ML-KULeuven/dtaianomaly",
+  "Minqi824/ADBench",
+  "sintel-dev/Orion",
+  "Nixtla/nixtla",
+  "selimfirat/pysad",
+  "TheDatumOrg/TSB-UAD",
+  "zhangzw16/TADNet",
+  "thuml/Time-Series-Library",
+  "ankane/trend-api",
+  "CASIA-LMC-Lab/AnomalyGPT",
+  "elki-project/elki",
+]

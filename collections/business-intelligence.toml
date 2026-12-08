@@ -1,0 +1,20 @@
+name = "Business Intelligence"
+description = "Open source projects in the Business Intelligence space. Started from the OSSInsight collection of the same name."
+repos = [
+  "metabase/metabase",
+  "apache/superset",
+  "getredash/redash",
+  "cube-js/cube",
+  "chartbrew/chartbrew",
+  "ankane/blazer",
+  "sqlpad/sqlpad",
+  "dataease/dataease",
+  "pinterest/querybook",
+  "tellery/tellery",
+  "visivo-io/visivo",
+  "evidence-dev/evidence",
+  "plotly/dash",
+  "streamlit/streamlit",
+  "mckinsey/vizro",
+  "gradio-app/gradio",
+]

@@ -1,0 +1,14 @@
+name = "AI FinOps"
+description = "Open source projects in the AI FinOps space. Started from the OSSInsight collection of the same name."
+repos = [
+  "BerriAI/litellm",
+  "mlflow/mlflow",
+  "langfuse/langfuse",
+  "openlit/openlit",
+  "Helicone/helicone",
+  "AgentOps-AI/agentops",
+  "pydantic/logfire",
+  "uptrain-ai/uptrain",
+  "traceloop/openllmetry",
+  "whylabs/whylogs",
+]

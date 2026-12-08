@@ -1,0 +1,15 @@
+name = "AI Workflow Orchestration"
+description = "Open source projects in the AI Workflow Orchestration space. Started from the OSSInsight collection of the same name."
+repos = [
+  "n8n-io/n8n",
+  "apache/airflow",
+  "PrefectHQ/prefect",
+  "dagster-io/dagster",
+  "Netflix/metaflow",
+  "temporalio/temporal",
+  "mlflow/mlflow",
+  "kubeflow/kubeflow",
+  "spotify/luigi",
+  "zenml-io/zenml",
+  "ray-project/ray",
+]

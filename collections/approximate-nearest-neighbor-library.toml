@@ -1,0 +1,21 @@
+name = "Approximate Nearest Neighbor Library"
+description = "Open source projects in the Approximate Nearest Neighbor Library space. Started from the OSSInsight collection of the same name."
+repos = [
+  "spotify/annoy",
+  "ryanrhymes/panns",
+  "vioshyvo/mrpt",
+  "pixelogik/NearPy",
+  "aaalgo/kgraph",
+  "nmslib/nmslib",
+  "nmslib/hnswlib",
+  "lyst/rpforest",
+  "facebookresearch/faiss",
+  "ekzhu/datasketch",
+  "lmcinnes/pynndescent",
+  "NGT-labs/NGT",
+  "microsoft/SPTAG",
+  "kakao/n2",
+  "alexklibisz/elastiknn",
+  "opensearch-project/k-NN",
+  "microsoft/DiskANN",
+]

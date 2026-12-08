@@ -1,0 +1,12 @@
+name = "CSS Framework"
+description = "Open source projects in the CSS Framework space. Started from the OSSInsight collection of the same name."
+repos = [
+  "twbs/bootstrap",
+  "foundation/yeti",
+  "jgthms/bulma",
+  "uikit/uikit",
+  "Semantic-Org/Semantic-UI",
+  "Dogfalo/materialize",
+  "pure-css/pure",
+  "tailwindlabs/tailwindcss",
+]

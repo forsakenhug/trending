@@ -1,0 +1,15 @@
+name = "Edge AI"
+description = "Open source projects in the Edge AI space. Started from the OSSInsight collection of the same name."
+repos = [
+  "google-ai-edge/mediapipe",
+  "apple/coremltools",
+  "microsoft/onnxruntime",
+  "onnx/onnx",
+  "Tencent/ncnn",
+  "alibaba/MNN",
+  "pytorch/executorch",
+  "openvinotoolkit/openvino",
+  "mlc-ai/mlc-llm",
+  "ggml-org/llama.cpp",
+  "mozilla-ai/llamafile",
+]

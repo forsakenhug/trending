@@ -1,0 +1,21 @@
+name = "AI Agent Frameworks"
+description = "Open source projects in the AI Agent Frameworks space. Started from the OSSInsight collection of the same name."
+repos = [
+  "VoltAgent/voltagent",
+  "langchain-ai/langchain",
+  "crewAIInc/crewAI",
+  "microsoft/autogen",
+  "agno-agi/agno",
+  "openai/openai-agents-python",
+  "pydantic/pydantic-ai",
+  "yoheinakajima/babyagi",
+  "Significant-Gravitas/AutoGPT",
+  "microsoft/JARVIS",
+  "FoundationAgents/MetaGPT",
+  "aiwaves-cn/agents",
+  "langroid/langroid",
+  "camel-ai/camel",
+  "ag2ai/ag2",
+  "omega-memory/omega-memory",
+  "mastra-ai/mastra",
+]

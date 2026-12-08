@@ -1,0 +1,18 @@
+name = "AI Coding Assistants"
+description = "Open source projects in the AI Coding Assistants space. Started from the OSSInsight collection of the same name."
+repos = [
+  "TabbyML/tabby",
+  "Fission-AI/OpenSpec",
+  "avante-corp/avante.nvim",
+  "github/CopilotForXcode",
+  "sourcegraph/cody-public-snapshot",
+  "coleam00/Archon",
+  "sweepai/sweep",
+  "codestoryai/aide",
+  "JetBrains/intellij-community",
+  "aws/amazon-q-developer-cli",
+  "e2b-dev/E2B",
+  "Exafunction/windsurf.vim",
+  "smallcloudai/refact",
+  "codota/TabNine",
+]

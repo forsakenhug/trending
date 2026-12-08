@@ -1,0 +1,14 @@
+name = "LLM DevTools"
+description = "Open source projects in the LLM DevTools space. Started from the OSSInsight collection of the same name."
+repos = [
+  "fauxpilot/fauxpilot",
+  "TabbyML/tabby",
+  "danielgross/localpilot",
+  "continuedev/continue",
+  "Aider-AI/aider",
+  "smallcloudai/refact",
+  "sourcegraph/cody-vs",
+  "BloopAI/bloop",
+  "codefuse-ai/codefuse-chatbot",
+  "cline/cline",
+]

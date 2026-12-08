@@ -1,0 +1,17 @@
+name = "AI Infrastructure"
+description = "Open source projects in the AI Infrastructure space. Started from the OSSInsight collection of the same name."
+repos = [
+  "ray-project/ray",
+  "triton-inference-server/server",
+  "bentoml/BentoML",
+  "skypilot-org/skypilot",
+  "mlflow/mlflow",
+  "kserve/kserve",
+  "SeldonIO/seldon-core",
+  "grafana/grafana",
+  "prometheus/prometheus",
+  "langfuse/langfuse",
+  "wandb/wandb",
+  "determined-ai/determined",
+  "kubeflow/kubeflow",
+]

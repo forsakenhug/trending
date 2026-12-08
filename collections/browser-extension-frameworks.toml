@@ -1,0 +1,16 @@
+name = "Browser Extension Frameworks"
+description = "Open source projects in the Browser Extension Frameworks space. Started from the OSSInsight collection of the same name."
+repos = [
+  "PlasmoHQ/plasmo",
+  "extension-js/extension.js",
+  "wxt-dev/wxt",
+  "crxjs/chrome-extension-tools",
+  "guocaoyi/create-chrome-ext",
+  "stateful/web-extension-starter-kit",
+  "abhijithvijayan/web-extension-starter",
+  "alibaba/browser-extension-kit",
+  "Jonghakseo/chrome-extension-boilerplate-react-vite",
+  "aklinker1/vite-plugin-web-extension",
+  "antfu-collective/vitesse-webext",
+  "lxieyang/chrome-extension-boilerplate-react",
+]

@@ -1,0 +1,18 @@
+name = "Diagram as Code"
+description = "Open source projects in the Diagram as Code space. Started from the OSSInsight collection of the same name."
+repos = [
+  "plantuml/plantuml",
+  "mermaid-js/mermaid",
+  "plantuml-stdlib/C4-PlantUML",
+  "BurntSushi/erd",
+  "ivanceras/svgbob",
+  "vega/vega",
+  "vega/vega-lite",
+  "mingrammer/diagrams",
+  "excalidraw/excalidraw",
+  "bpmn-io/bpmn-js",
+  "yuzutech/kroki",
+  "tldraw/tldraw",
+  "d2lang/d2",
+  "meshery/meshery",
+]

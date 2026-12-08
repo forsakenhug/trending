@@ -1,0 +1,16 @@
+name = "Model Compression"
+description = "Open source projects in the Model Compression space. Started from the OSSInsight collection of the same name."
+repos = [
+  "huggingface/optimum",
+  "bitsandbytes-foundation/bitsandbytes",
+  "AutoGPTQ/AutoGPTQ",
+  "IST-DASLab/gptq",
+  "qwopqwop200/GPTQ-for-LLaMa",
+  "deepspeedai/DeepSpeed-MII",
+  "deepspeedai/DeepSpeed",
+  "hpcaitech/ColossalAI",
+  "mlc-ai/mlc-llm",
+  "ggml-org/llama.cpp",
+  "microsoft/onnxruntime",
+  "pytorch/executorch",
+]

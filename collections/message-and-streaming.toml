@@ -1,0 +1,20 @@
+name = "Message and Streaming"
+description = "Open source projects in the Message and Streaming space. Started from the OSSInsight collection of the same name."
+repos = [
+  "apache/pulsar",
+  "apache/kafka",
+  "rabbitmq/rabbitmq-server",
+  "apache/activemq",
+  "apache/rocketmq",
+  "nsqio/nsq",
+  "celery/celery",
+  "redpanda-data/redpanda",
+  "nats-io/nats-server",
+  "dkron-io/dkron",
+  "emqx/emqx",
+  "zeromq/libzmq",
+  "vernemq/vernemq",
+  "apache/flink",
+  "bloomberg/blazingmq",
+  "AutoMQ/automq",
+]

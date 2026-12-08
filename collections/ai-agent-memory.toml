@@ -1,0 +1,12 @@
+name = "AI Agent Memory"
+description = "Open source projects in the AI Agent Memory space. Started from the OSSInsight collection of the same name."
+repos = [
+  "mem0ai/mem0",
+  "letta-ai/letta",
+  "langchain-ai/langmem",
+  "run-llama/llama_index",
+  "deepset-ai/haystack",
+  "memvid/memvid",
+  "getzep/zep-python",
+  "pingcap/tidb",
+]

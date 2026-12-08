@@ -1,0 +1,13 @@
+name = "Open Source Forum Software"
+description = "Open source projects in the Open Source Forum Software space. Started from the OSSInsight collection of the same name."
+repos = [
+  "forem/forem",
+  "discourse/discourse",
+  "NodeBB/NodeBB",
+  "flarum/flarum",
+  "debiki/talkyard",
+  "phpbb/phpbb",
+  "fluxbb/fluxbb",
+  "LemmyNet/lemmy",
+  "apache/answer",
+]

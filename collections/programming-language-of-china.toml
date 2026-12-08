@@ -1,0 +1,28 @@
+name = "Programming Language of China"
+description = "Open source projects in the Programming Language of China space. Started from the OSSInsight collection of the same name."
+repos = [
+  "aliyun/darabonba",
+  "AnonymousAAArdvark/qi",
+  "aya-prover/aya-dev",
+  "baixing/jedi",
+  "calcit-lang/calcit",
+  "cicada-lang/cicada",
+  "cinogama/woolang",
+  "covscript/covscript",
+  "daokoder/dao",
+  "deeplang-org/deeplang",
+  "fanx-dev/fanx",
+  "goplus/xgo",
+  "HVML/PurC",
+  "stalyx-meow/karl",
+  "kcl-lang/kcl",
+  "linuxdeepin/unilang",
+  "naxlang/nax",
+  "ProjectDimlight/RuCalculus",
+  "StepfenShawn/Cantonese",
+  "tu-lang/tu",
+  "wa-lang/wa",
+  "wenyan-lang/wenyan",
+  "XtherDevTeam/reXscript",
+  "yuyan-lang/yuyan",
+]

@@ -1,0 +1,9 @@
+# Extra repositories to track, one owner/name per line.
+#
+# You only need this file for repositories the automatic rules miss:
+# anything with 1,000+ stars, or 100+ stars and under 90 days old, is found
+# on its own. Repositories named in collections/ are tracked too.
+#
+# Keep the list sorted. Open a pull request to add a line.
+
+mitchellfarley/trending

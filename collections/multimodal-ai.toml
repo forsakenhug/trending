@@ -1,0 +1,17 @@
+name = "Multimodal AI"
+description = "Open source projects in the Multimodal AI space. Started from the OSSInsight collection of the same name."
+repos = [
+  "openai/whisper",
+  "ggml-org/whisper.cpp",
+  "coqui-ai/TTS",
+  "myshell-ai/OpenVoice",
+  "suno-ai/bark",
+  "haotian-liu/LLaVA",
+  "openai/CLIP",
+  "facebookresearch/ImageBind",
+  "lucidrains/imagen-pytorch",
+  "salesforce/BLIP",
+  "pipecat-ai/pipecat",
+  "livekit/agents",
+  "microsoft/SpeechT5",
+]

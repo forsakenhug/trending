@@ -1,0 +1,16 @@
+name = "WebAssembly Runtime"
+description = "Open source projects in the WebAssembly Runtime space. Started from the OSSInsight collection of the same name."
+repos = [
+  "wasmerio/wasmer",
+  "bytecodealliance/wasmtime",
+  "wasm3/wasm3",
+  "WasmEdge/WasmEdge",
+  "wasm-micro-runtime/wasm-micro-runtime",
+  "lunatic-solutions/lunatic",
+  "wasmerio/wasmer-go",
+  "wazero/wazero",
+  "wasmerio/wasmer-python",
+  "AssemblyScript/assemblyscript",
+  "oracle/graal",
+  "wa-lang/wa",
+]

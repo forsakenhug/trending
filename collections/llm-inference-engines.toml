@@ -1,0 +1,19 @@
+name = "LLM Inference Engines"
+description = "Open source projects in the LLM Inference Engines space. Started from the OSSInsight collection of the same name."
+repos = [
+  "ollama/ollama",
+  "ggml-org/llama.cpp",
+  "vllm-project/vllm",
+  "nomic-ai/gpt4all",
+  "oobabooga/textgen",
+  "open-webui/open-webui",
+  "huggingface/text-generation-inference",
+  "mlc-ai/web-llm",
+  "kvcache-ai/ktransformers",
+  "EricLBuehler/mistral.rs",
+  "mozilla-ai/llamafile",
+  "ollama/ollama-js",
+  "mudler/LocalAI",
+  "lm-sys/FastChat",
+  "sgl-project/sglang",
+]

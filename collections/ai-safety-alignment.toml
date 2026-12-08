@@ -1,0 +1,18 @@
+name = "AI Safety & Alignment"
+description = "Open source projects in the AI Safety & Alignment space. Started from the OSSInsight collection of the same name."
+repos = [
+  "NVIDIA-NeMo/Guardrails",
+  "guardrails-ai/guardrails",
+  "protectai/llm-guard",
+  "NVIDIA/garak",
+  "llm-attacks/llm-attacks",
+  "data-privacy-stack/presidio",
+  "microsoft/responsible-ai-toolbox",
+  "fairlearn/fairlearn",
+  "Trusted-AI/AIF360",
+  "Trusted-AI/AIX360",
+  "shap/shap",
+  "meta-pytorch/captum",
+  "openai/evals",
+  "openai/safety-gym",
+]

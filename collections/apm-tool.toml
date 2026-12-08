@@ -1,0 +1,17 @@
+name = "APM Tool"
+description = "Open source projects in the APM Tool space. Started from the OSSInsight collection of the same name."
+repos = [
+  "apache/skywalking",
+  "signoz/signoz",
+  "dropwizard/metrics",
+  "pinpoint-apm/pinpoint",
+  "origin-brain/deepops",
+  "jaegertracing/jaeger",
+  "openzipkin/zipkin",
+  "elastic/apm-server",
+  "open-telemetry/opentelemetry-collector",
+  "timescale/promscale",
+  "graphite-project/graphite-web",
+  "uptrace/uptrace",
+  "ClickHouse/ClickStack",
+]

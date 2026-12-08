@@ -1,0 +1,19 @@
+name = "RAG Frameworks"
+description = "Open source projects in the RAG Frameworks space. Started from the OSSInsight collection of the same name."
+repos = [
+  "run-llama/llama_index",
+  "langchain-ai/langchain",
+  "HKUDS/RAG-Anything",
+  "langgenius/dify",
+  "Mintplex-Labs/anything-llm",
+  "deepset-ai/haystack",
+  "FlowiseAI/Flowise",
+  "weaviate/Verba",
+  "pinecone-io/canopy",
+  "ragapp/ragapp",
+  "OSU-NLP-Group/HippoRAG",
+  "gomate-community/TrustRAG",
+  "infiniflow/ragflow",
+  "SensAI-PT/RAGMeUp",
+  "llm-tools/embedJs",
+]

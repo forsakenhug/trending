@@ -1,0 +1,18 @@
+name = "X as Code"
+description = "Open source projects in the X as Code space. Started from the OSSInsight collection of the same name."
+repos = [
+  "ansible/ansible",
+  "puppetlabs/puppet",
+  "hashicorp/terraform",
+  "pulumi/pulumi",
+  "bytebase/bytebase",
+  "KusionStack/kusion",
+  "dagger/dagger",
+  "aws/aws-cdk",
+  "crossplane/crossplane",
+  "kubevela/kubevela",
+  "meshery/meshery",
+  "winglang/wing",
+  "kcl-lang/kcl",
+  "opentofu/opentofu",
+]

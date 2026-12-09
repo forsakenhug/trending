@@ -5,11 +5,13 @@ import json
 import os
 import re
 import shutil
+from urllib.parse import urlsplit
 
 from . import collections, rank, store
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE_URL = (os.environ.get("TRENDING_SITE_URL") or "https://trending.co").rstrip("/")
+SITE_URL_OVERRIDE = os.environ.get("TRENDING_SITE_URL")
+SITE_URL = (SITE_URL_OVERRIDE or "https://trending.co").rstrip("/")
 REPO_URL = (os.environ.get("TRENDING_REPO_URL") or "https://github.com/mitchellfarley/trending").rstrip("/")
 LANGUAGE_MIN_REPOS = 150  # languages with fewer tracked repos get no list of their own
 PERIOD_LABEL = {"daily": "Today", "weekly": "This week", "monthly": "This month"}
@@ -312,5 +314,21 @@ def page_collection(meta, col):
 
 
 def page_404(meta):
-    body = '<main><h1>Page not found</h1><p class="lede">That page does not exist. <a href="/">Go to the home page</a>.</p></main>'
-    return layout("Not found · trending", "Page not found.", body, "/", meta)
+    # Pages serves this document at the missing URL, not necessarily at /404.html.
+    root = "/"
+    if SITE_URL_OVERRIDE:
+        root = "/" + urlsplit(SITE_URL).path.strip("/")
+        if root != "/":
+            root += "/"
+    else:
+        # GitHub Actions sets owner/repo for the deployment; only the upstream
+        # site defaults to the root-level trending.co proxy.
+        repository = os.environ.get("GITHUB_REPOSITORY", "")
+        owner, _, name = repository.partition("/")
+        if (name and repository.lower() != "mitchellfarley/trending"
+                and name.lower() != f"{owner.lower()}.github.io"):
+            root = f"/{name}/"
+    root = esc(root)
+    body = (f'<main><h1>Page not found</h1><p class="lede">That page does not exist. '
+            f'<a href="{root}">Go to the home page</a>.</p></main>')
+    return layout("Not found · trending", "Page not found.", body, root, meta)
